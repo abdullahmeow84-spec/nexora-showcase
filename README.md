@@ -6,5 +6,4 @@
 - **Post-Sale Shutdown:** Seller's live Nexora server/instance will be decommissioned after cleared payment and handover
 - **Release Check:** `nexora-handover-release.zip` (649,530 bytes) | SHA-256: `cc5ee82e4605f238806d90751a5a3e237fc85aed44c7c6d6a57abd6f6d7d59aa`
 
-Showcase & Details: [Manus Showcase Link]
-Contact for serious acquisition inquiries: [Your Email / Contact]
+ - **Contact:** abdullah.meow84@gmail.com
